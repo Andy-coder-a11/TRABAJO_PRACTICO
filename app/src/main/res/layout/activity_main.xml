@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_marginLeft="15dp"
+        android:layout_marginRight="15dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/txtIngresa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="INGRESA TU CODIGO"
+            android:layout_marginTop="20dp"
+            android:textSize="30sp" />
+
+        <EditText
+            android:id="@+id/edtcodigo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="CODIGO"
+            android:inputType="number"
+            android:textColorHint="#AAAAAA"
+            android:layout_marginTop="20dp"
+            android:textSize="21sp" />
+
+        <Button
+            android:id="@+id/btnEnviar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:layout_margin="30dp"
+            android:backgroundTint="#771B87"
+            android:text="ENVIAR"
+            android:textSize="32sp"
+            android:textColor="#FFFFFF" />
+
+        <!-- TextView para mostrar la RESPUESTA que regresa desde la segunda pantalla -->
+        <TextView
+            android:id="@+id/txtRespuesta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:textSize="20sp"
+            android:textColor="#771B87"
+            android:text="" />
+
+    </LinearLayout>
+
+</RelativeLayout>

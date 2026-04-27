@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".codigo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_marginLeft="15dp"
+        android:layout_marginRight="15dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true">
+
+        <TextView
+            android:id="@+id/txtcodigomostrar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="SU CODIGO ES:"
+            android:textSize="30sp" />
+
+        <!-- Muestra el código recibido desde MainActivity -->
+        <TextView
+            android:id="@+id/txtmostrar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textSize="26sp"
+            android:textColor="#771B87"
+            android:layout_marginTop="10dp"
+            android:text="" />
+
+        <!-- Campo para ingresar la respuesta a enviar de vuelta -->
+        <EditText
+            android:id="@+id/edtRespuesta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ESCRIBE TU RESPUESTA"
+            android:textColorHint="#AAAAAA"
+            android:layout_marginTop="40dp"
+            android:textSize="21sp" />
+
+        <!-- Botón para REGRESAR y enviar datos a MainActivity -->
+        <Button
+            android:id="@+id/btnRegresar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:layout_margin="30dp"
+            android:backgroundTint="#771B87"
+            android:text="REGRESAR"
+            android:textSize="28sp"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+</RelativeLayout>
